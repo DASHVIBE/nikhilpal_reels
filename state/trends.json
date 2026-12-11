@@ -1,30 +1,27 @@
 {
- "date": "2026-12-11",
- "at": "05:03",
+ "date": "2026-12-12",
+ "at": "04:48",
  "topics": [
   {
-   "topic": "Kadaake ki thand aur kohra wali subah",
-   "why": "Weather reports this week say there's a cold wave and dense fog across North India, with rain from 10 December and fog expected on 11 and 12 December.",
-   "angle": "Mama doesn't want to pay the geyser bill, so he 'heats' water in the sun and hands it to Chintu, and in the fog he says 'Namaste ji' to the colony's lamp post."
+   "topic": "Kadaake ki thand aur dhund wali subah",
+   "why": "North India is in a cold wave this week, with dense fog alerts for UP and nearby states. Mornings are freezing.",
+   "angle": "Mama won't switch on the geyser to save electricity and claims that 'thande paani se nahana sehat ke liye best hai'. Then he spends the whole day inside his razai while Chintu and Pinki compete for the one heater."
   },
   {
-   "topic": "Shaadi season ka shagun aur gold rate tension",
-   "why": "It's peak wedding season, invitation cards keep arriving, and this morning's news says gold and silver prices are holding steady.",
-   "angle": "Mama puts the same ₹101 shagun envelope into three weddings and checks the gold rate every day as if he's about to buy, but in the end gives the bride a steel dabba."
+   "topic": "Gold rate today: Mama ka roz ka ritual",
+   "why": "'Gold rate today' is India's No. 1 Google search of 2026, released this week, and gold and silver prices fell again this week, right in the middle of wedding season.",
+   "angle": "Mama checks the gold rate ten times a day and keeps promising Pinki a chain 'jab rate aur girega'. When it finally drops, he decides it will drop even more and waits again."
   },
   {
-   "topic": "Colony mein women's cricket fever",
-   "why": "Today's headlines say the India captain scored a century on Day 2 of the one-off Test between the India and South Africa women's teams.",
-   "angle": "Pinki gets inspired and hits a century in the colony match, and every ball breaks a window. Mama, worried about the cost of glass, puts up a 'shot mat maaro' rule."
+   "topic": "'67' meme wala ghar",
+   "why": "Google's Year in Search 2026 named the '67' meme India's top trending meme, so kids everywhere are shouting it again this week.",
+   "angle": "Chintu answers every question with '67!', including homework, the time and the price of tomatoes. Then the kirana uncle actually charges Mama ₹67, and Mama loses it."
   },
   {
-   "topic": "Ghar mein chess championship",
-   "why": "India lost the World Chess Championship title this week, and chess is the talk of the town again.",
-   "angle": "Chintu challenges Mama to a game of chess. Mama, the miser, won't let any of his pieces get 'killed', and when he starts losing he says, 'board ka rent toh mera hai.'"
+   "topic": "31 December se pehle khareed lo! Year-end price hike",
+   "why": "Car makers and many other sellers have announced price hikes from 1 January, so ads everywhere say 'buy before 31 December'.",
+   "angle": "Mama falls for 'kal se mehenga ho jayega' and rushes to buy something big. He ends up bargaining for the cheapest item in the showroom: a free keychain and a car air freshener."
   }
  ],
- "used": [
-  0,
-  1
- ]
+ "used": []
 }
