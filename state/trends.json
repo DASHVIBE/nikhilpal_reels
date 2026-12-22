@@ -1,30 +1,27 @@
 {
- "date": "2026-12-22",
- "at": "04:18",
+ "date": "2026-12-23",
+ "at": "05:21",
  "topics": [
   {
-   "topic": "Kadaake ki thand, kohra aur baarish ka alert",
-   "why": "There is a cold-wave and dense-fog alert across North India, and winter rain is forecast for Delhi-NCR, Punjab, Haryana and Rajasthan this week.",
-   "angle": "To save on electricity, Mama bans the geyser and heater and announces a 'dhoop mein nahao' rule. Then the fog is so thick that no sun comes out, and Mama ends up sitting in the kitchen hugging the chai ki ketli."
+   "topic": "Kadaake ki thand aur ghana kohra",
+   "why": "IMD ne cold wave aur bahut ghane kohre ka alert diya hai, jo 25 December tak North India mein rahega; trains aur flights late chal rahi hain.",
+   "angle": "Bijli ka bill bachane ke liye Mama heater nahi chalne dete aur poore ghar ko ek hi razai mein bitha dete hain, phir kohre mein doodh lene nikalte hain aur galti se padosi ke ghar pahunch jaate hain."
   },
   {
-   "topic": "Sona sasta ho gaya!",
-   "why": "Gold prices fell this morning after a global slide, and silver crashed on MCX, right in the middle of shaadi season.",
-   "angle": "Mama hears 'sona sasta' and runs to the jeweller with his gullak, then bargains for so long over a 1-gram ring that the price goes back up. Pinki keeps adding up the 'kitna bacha' maths."
+   "topic": "Winter vacation shuru, bacche ghar par",
+   "why": "Aaj 23 December se kai jagah schools mein sardiyon ki chhuttiyan shuru ho gayi hain, aur baaki states mein bhi is hafte shuru ho rahi hain.",
+   "angle": "Pinki ki chhuttiyon ki poori list taiyaar hai, jabki Mama ka 'free trip' wala plan bas colony ke park aur kirana shop tak jaata hai, aur Chintu ka holiday homework bhi Mama ke sir aa jaata hai."
   },
   {
-   "topic": "Christmas wala Secret Santa",
-   "why": "Christmas is this Friday, and schools, offices and colony societies are busy doing Secret Santa gift exchanges and decorations.",
-   "angle": "Chintu gets Mama in the colony Secret Santa. Mama re-wraps a gift he got last Diwali, and the colony works out exactly where it came from."
+   "topic": "Christmas ka Secret Santa aur gift exchange",
+   "why": "Christmas is Friday 25 December ko hai, aur schools, offices aur colonies mein Secret Santa aur gift exchange ki taiyari chal rahi hai.",
+   "angle": "Mama colony ke Secret Santa mein phas jaate hain aur pichhle saal mila hua gift naya wrapping paper lagakar aage badha dete hain, jo ghoom-phir kar wapas unhi ke paas aa jaata hai."
   },
   {
-   "topic": "Saal ka sabse chhota din + Maths Day",
-   "why": "Today, 22 December, is the winter solstice, so the year's shortest day, and also National Mathematics Day.",
-   "angle": "Chintu argues that the day is short so his homework should be short too. Pinki fires off 'Maths Day' sums at him, and Mama asks the kirana uncle for a discount on the shortest day of the year."
+   "topic": "India vs Sri Lanka T20 series ka josh",
+   "why": "Pehle T20 mein India ne Sri Lanka ko 5 wicket se haraya aur series mein 1-0 se aage ho gaya; agle match ka intezaar hai.",
+   "angle": "Chintu aur Pinki TV par match dekhna chahte hain, Mama bijli bachane ke chakkar mein radio commentary sunwate hain, aur phir khud har over par ghar mein 'third umpire' ban kar faisle sunate hain."
   }
  ],
- "used": [
-  0,
-  1
- ]
+ "used": []
 }
