@@ -1,30 +1,27 @@
 {
- "date": "2027-01-01",
- "at": "05:59",
+ "date": "2027-01-02",
+ "at": "04:13",
  "topics": [
   {
-   "topic": "New Year Resolution ka pehla din",
-   "why": "Aaj 1 January 2027 hai, aur har ghar mein log 'is saal pakka' wale resolution bana rahe hain.",
-   "angle": "Mama ka resolution hai 'is saal ek bhi paisa faltu kharch nahi karunga', aur wo Chintu ke gym wale resolution ko rokne ke liye colony ki free morning walk ko 'gym membership' bata deta hai. Pinki ka 'no phone' resolution 11 baje tak toot jaata hai."
-  },
-  {
    "topic": "Kadaake ki thand aur ghana kohra",
-   "why": "North India mein cold wave aur dense fog chal raha hai, aur IMD ne naye saal par kohre, baarish aur barfbaari ka alert diya hai.",
-   "angle": "Mama bijli ka bill bachane ke liye geyser band kar deta hai aur kehta hai thande paani se nahana 'sehat ka raaz' hai. Phir kohre mein wo galat ghar ka darwaza khatkhata deta hai, aur Chintu-Pinki razai se bahar nikalne ke liye toss karte hain."
+   "why": "IMD has put out dense fog and cold wave alerts for Delhi, Punjab, Haryana, UP and Bihar this weekend, with fresh snow in the hills from 2 January.",
+   "angle": "Mama won't run the heater because of the bijli bill and makes everyone sit under one razai, while Chintu gets lost in the fog on the way to the kirana shop and ends up buying milk at the neighbour's gate."
   },
   {
-   "topic": "1 January se sab mehenga",
-   "why": "Naye saal se gaadi, AC, mobile aur roz ki FMCG cheezon ke daam badhne ki khabar hai, aur LPG ke daam bhi badal sakte hain.",
-   "angle": "Mama 31 December ki raat kirana shop par 'purane rate' par das saal ka sabun aur biscuit stock karne pahunch jaata hai. Ab poora ghar sabun ke dabbon ke beech se raasta bana kar chal raha hai."
+   "topic": "New Year resolution ka doosra din",
+   "why": "It's the first weekend of 2027, and every family is talking about resolutions that are already wobbling by 2 January.",
+   "angle": "Pinki's '5 baje utthke yoga' plan loses to the razai, and Mama's 'is saal kharcha zero' resolution ends with him secretly buying samose and blaming Chintu."
   },
   {
-   "topic": "Ghar mein cricket series ka bukhaar",
-   "why": "Zimbabwe ki team 25 saal baad India daure par aayi hai aur cricket ki khabrein trend kar rahi hain.",
-   "angle": "Chintu aur Pinki colony mein apni 'international series' shuru karte hain. Mama naya ball khareedne ki jagah purane ball par tape chipka deta hai, aur khud umpire ban kar har faisla usi team ke haq mein deta hai jo usse chai pilaaye."
+   "topic": "Kal India ka ODI match, colony mein TV ki jung",
+   "why": "India's home ODI series opens on Sunday, 3 January, so weekend plans all over the colony are being made around the match.",
+   "angle": "Mama invites the whole colony to watch at his place to look generous, then charges for chai and tells people the TV 'bijli khaata hai'."
+  },
+  {
+   "topic": "Online sale mein ab '30 din ka asli daam' dikhega",
+   "why": "New e-commerce rules from 1 January 2027 say a discount has to show the lowest price of the last 30 days, and shoppers are checking whether sale prices are real.",
+   "angle": "Mama scrolls through 30 days of old prices to catch a 'fake discount', then goes to the kirana shop and asks the shopkeeper for a 'pichhle mahine ka rate' on every packet."
   }
  ],
- "used": [
-  0,
-  1
- ]
+ "used": []
 }
